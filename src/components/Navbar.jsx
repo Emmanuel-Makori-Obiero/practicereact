@@ -1,5 +1,5 @@
 import React from "react";
-import Padlock from "../assets/padlock.svg";
+import Padlock from "../assets/Padlock.svg";
 import { Link } from "react-router-dom";
 
 export const Navbar = () => {
