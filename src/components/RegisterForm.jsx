@@ -196,6 +196,15 @@ export const RegisterForm = () => {
           >
             Complete registration
           </button>
+          <div className="flex items-center justify-center mt-4 text-sm text-slate-600">
+            <p>Already have an account?&nbsp;</p>
+            <Link
+              to="/Login"
+              className="text-blue-600 font-medium hover:underline"
+            >
+              Login
+            </Link>
+          </div>
         </form>
       </div>
     </div>
