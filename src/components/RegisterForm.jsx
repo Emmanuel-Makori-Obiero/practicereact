@@ -28,17 +28,16 @@ export const RegisterForm = () => {
       Gender: Gender,
     };
 
-    if (Password !== ConfirmPassword) {
-      alert("passwords do not match");
-      return;
-    }
-
     const existingUsers =
       JSON.parse(localStorage.getItem("registeredUsers")) || [];
 
     const updatedUsers = [...existingUsers, newUser];
-
     localStorage.setItem("registeredUsers", JSON.stringify(updatedUsers));
+
+    if (Password !== ConfirmPassword) {
+      alert("passwords do not match");
+      return;
+    }
 
     navigate("/Dashboard");
   };

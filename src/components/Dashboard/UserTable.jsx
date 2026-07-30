@@ -45,12 +45,12 @@ export const UserTable = () => {
                 className="border-b border-slate-100 hover:bg-slate-50"
               >
                 <td className="py-3 px-4 text-slate-600">{user.firstName}</td>
-                <td className="py-3 px-4 text-slate-600">{user.lastName}</td>
-                <td className="py-3 px-4 text-slate-600">{user.username}</td>
-                <td className="py-3 px-4 text-slate-600">{user.email}</td>
-                <td className="py-3 px-4 text-slate-600">{user.phone}</td>
-                <td className="py-3 px-4 text-slate-600">{user.gender}</td>
-                <td className="py-3 px-4 text-slate-600">{user.dateOfBirth}</td>
+                <td className="py-3 px-4 text-slate-600">{user.LastName}</td>
+                <td className="py-3 px-4 text-slate-600">{user.Username}</td>
+                <td className="py-3 px-4 text-slate-600">{user.Email}</td>
+                <td className="py-3 px-4 text-slate-600">{user.Phone}</td>
+                <td className="py-3 px-4 text-slate-600">{user.Gender}</td>
+                <td className="py-3 px-4 text-slate-600">{user.DateOfBirth}</td>
               </tr>
             ))
           )}
