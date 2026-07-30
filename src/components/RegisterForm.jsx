@@ -17,10 +17,28 @@ export const RegisterForm = () => {
   const handleRegister = (e) => {
     e.preventDefault();
 
+    const newUser = {
+      id: Date.now(),
+      FirstName: firstName,
+      LastName: LastName,
+      UserName: UserName,
+      Email: Email,
+      Phone: Phone,
+      DateOfBirth: DateOfBirth,
+      Gender: Gender,
+    };
+
     if (Password !== ConfirmPassword) {
       alert("passwords do not match");
       return;
     }
+
+    const existingUsers =
+      JSON.parse(localStorage.getItem("registeredUsers")) || [];
+
+    const updatedUsers = [...existingUsers, newUser];
+
+    localStorage.setItem("registeredUsers", JSON.stringify(updatedUsers));
 
     navigate("/Dashboard");
   };
